@@ -19,6 +19,9 @@ shared_catalog_skills:
 - librarian
 - local-system-admin-context
 - native-web-search
+- netbox
+- netbox-api-integration
+- netbox-data-modeling
 - openscad
 - pi-share
 - project-skill-bootstrap

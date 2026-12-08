@@ -1,0 +1,11 @@
+{
+  "title": "netbox",
+  "description": "Hub skill for the NetBox ecosystem. Routes to specialized skills for data modeling, API integration, plugin development, change management, discovery, assurance, automation, and migration. Load this skill first to find the right specialist.",
+  "upstream": {
+    "repo": "netboxlabs/skills",
+    "path": "skills/netbox",
+    "ref": "main",
+    "commit": "dba5394669e846e252c64af22e0fa8ad2e649e07",
+    "entry_blob": "b04a5e02e59eaeb8220d74d3e96ee5a07e245763"
+  }
+}

@@ -205,6 +205,39 @@
         "host-native search routing; legacy Pi runner inactive"
       ]
     },
+    "netbox": {
+      "kind": "imported",
+      "entry_sha256": "dff70a853e97e0adc7ce8f4d900d3cd6d8e31435eda6646edc6ada8d56a324ad",
+      "upstream": {
+        "repo": "netboxlabs/skills",
+        "path": "skills/netbox",
+        "ref": "main",
+        "commit": "dba5394669e846e252c64af22e0fa8ad2e649e07",
+        "entry_blob": "b04a5e02e59eaeb8220d74d3e96ee5a07e245763"
+      }
+    },
+    "netbox-api-integration": {
+      "kind": "imported",
+      "entry_sha256": "c4140e3588324cd8d6582f4696a395ad1d6df400cb37515d2a93970883ec4d92",
+      "upstream": {
+        "repo": "netboxlabs/skills",
+        "path": "skills/netbox-api-integration",
+        "ref": "main",
+        "commit": "dba5394669e846e252c64af22e0fa8ad2e649e07",
+        "entry_blob": "9b46b30fafed5b37309ce2712c74b4603fcbe392"
+      }
+    },
+    "netbox-data-modeling": {
+      "kind": "imported",
+      "entry_sha256": "a10f288101861d9d55a037325006636fca1ddd534e26589a285f53ab9192df3d",
+      "upstream": {
+        "repo": "netboxlabs/skills",
+        "path": "skills/netbox-data-modeling",
+        "ref": "main",
+        "commit": "dba5394669e846e252c64af22e0fa8ad2e649e07",
+        "entry_blob": "6cf594ad0f55141fd305f67138e2f79da7a37a12"
+      }
+    },
     "openscad": {
       "kind": "imported",
       "entry_sha256": "e49b7c056c4f9cee67b6e3fa4620915ccdddf12278159db9073cc063ee957799",

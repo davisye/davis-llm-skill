@@ -1,0 +1,11 @@
+{
+  "title": "netbox-data-modeling",
+  "description": "Design and manage NetBox data models effectively. Covers site/location hierarchy, IPAM organization, device modeling, tenant assignment, custom fields vs tags vs config contexts, dependency ordering, and relationship patterns. Use when planning NetBox data structure, importing bulk data, or choosing between extensibility mechanisms.",
+  "upstream": {
+    "repo": "netboxlabs/skills",
+    "path": "skills/netbox-data-modeling",
+    "ref": "main",
+    "commit": "dba5394669e846e252c64af22e0fa8ad2e649e07",
+    "entry_blob": "6cf594ad0f55141fd305f67138e2f79da7a37a12"
+  }
+}

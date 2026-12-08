@@ -14,13 +14,14 @@
 - `shared/`：可复用的共享工作流源（core.md + meta.json）
 - `scripts/`：导入、安装、同步工具
 
-## 当前包含的 skill（30 个）
+## 当前包含的 skill（33 个）
 
 `apple-mail`、`attack-tree-construction`、`audio-transcription`、
 `browser-act`、`chrome-cdp-browser-control`、`cloudflare`、`commit`、
 `context7-docs`、`frontend-design`、`gh-address-comments`、`gh-fix-ci`、`ghidra`、
 `github`、`google-workspace`、`librarian`、`local-system-admin-context`、
-`native-web-search`、`openscad`、`pi-share`、`ppt-creator`、
+`native-web-search`、
+`netbox`、`netbox-api-integration`、`netbox-data-modeling`、`openscad`、`pi-share`、`ppt-creator`、
 `pptx`、`project-skill-bootstrap`、`send-notifications`、`sentry`、
 `skill-repo-manager`、`skillsmp-search`、`summarize`、`tmux`、
 `update-changelog`、`uv`
