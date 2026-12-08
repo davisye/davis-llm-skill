@@ -16,14 +16,14 @@ Codex skill merely because it is present in the catalog.
 - Shared workflow sources under `shared/`
 - Sync / import / install scripts under `scripts/`
 
-## Current skills (33)
+## Current skills (36)
 
 `apple-mail`, `attack-tree-construction`, `audio-transcription`,
 `browser-act`, `chrome-cdp-browser-control`, `cloudflare`, `commit`,
 `context7-docs`, `frontend-design`, `gh-address-comments`, `gh-fix-ci`, `ghidra`,
-`github`, `google-workspace`, `librarian`, `local-system-admin-context`,
+`github`, `github-coordinator`, `github-worker`, `google-workspace`, `librarian`, `local-system-admin-context`,
 `native-web-search`,
-`netbox`, `netbox-api-integration`, `netbox-data-modeling`, `openscad`, `pi-share`, `ppt-creator`,
+`netbox`, `netbox-api-integration`, `netbox-data-modeling`, `openscad`, `pi-share`, `polish-release`, `ppt-creator`,
 `pptx`, `project-skill-bootstrap`, `send-notifications`, `sentry`,
 `skill-repo-manager`, `skillsmp-search`, `summarize`, `tmux`,
 `update-changelog`, `uv`

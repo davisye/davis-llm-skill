@@ -38,6 +38,9 @@ runtime_only:
   codex:
   - academic-research-suite
   - agent-mailbox
+  - github-coordinator
+  - github-worker
+  - polish-release
   - write-awesome-readme
   pi: []
   dsh: []

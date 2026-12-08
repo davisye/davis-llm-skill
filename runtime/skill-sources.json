@@ -162,6 +162,34 @@
         "entry_blob": "03b2a00336ec9cbf4fc8ea624c3cf6b3920c0b2a"
       }
     },
+    "github-coordinator": {
+      "kind": "imported",
+      "entry_sha256": "5664f0f2a76e05b28add5b21c581cd58c247ceae12732772ef42bec84b39fb32",
+      "upstream": {
+        "repo": "samanhappy/mcphub",
+        "path": ".agents/skills/github-coordinator",
+        "ref": "v1.3.8",
+        "commit": "68bddaa9272e2ab558efb965cee5d10b2694116a",
+        "entry_blob": "f4b2ac6cbf6aa97bfee525246581016f07f52ebc"
+      },
+      "local_overlays": [
+        "Resolve MCPHub project dependencies from the target checkout"
+      ]
+    },
+    "github-worker": {
+      "kind": "imported",
+      "entry_sha256": "25f0cf4b595ed1911775d37c3dd0f6364d9704918b1c6503ed2c5fb60b883055",
+      "upstream": {
+        "repo": "samanhappy/mcphub",
+        "path": ".agents/skills/github-worker",
+        "ref": "v1.3.8",
+        "commit": "68bddaa9272e2ab558efb965cee5d10b2694116a",
+        "entry_blob": "cf9a86a6a29a70e9dba237a6af0c62e418bed180"
+      },
+      "local_overlays": [
+        "Resolve MCPHub project dependencies from the target checkout"
+      ]
+    },
     "google-workspace": {
       "kind": "imported",
       "entry_sha256": "45030cae07f2f31a6d780b49412b8e5449c99f05826efcc957f8aa6fba53118f",
@@ -259,6 +287,20 @@
         "commit": "0865c849befd2021490679f96a8dee58c84ac857",
         "entry_blob": "33a411129d9f5bcf8037dfc4665fed7f6faee98b"
       }
+    },
+    "polish-release": {
+      "kind": "imported",
+      "entry_sha256": "e77679e0a97116e5e25e4f1a5124475205db7cb8a5d8751e389bd80ceccf5227",
+      "upstream": {
+        "repo": "samanhappy/mcphub",
+        "path": ".agents/skills/polish-release",
+        "ref": "v1.3.8",
+        "commit": "68bddaa9272e2ab558efb965cee5d10b2694116a",
+        "entry_blob": "9b22bd414c638a7efa30da467ede9315069435ab"
+      },
+      "local_overlays": [
+        "Resolve MCPHub project dependencies from the target checkout"
+      ]
     },
     "project-skill-bootstrap": {
       "kind": "local",

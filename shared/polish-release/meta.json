@@ -1,0 +1,11 @@
+{
+  "title": "polish-release",
+  "description": "Polish an existing MCPHub GitHub release's body into the project's bilingual (English + Chinese) template format with a References section built from merged PRs. Use when 修改 release、整理发布说明、release notes、编辑 release 内容、发版后整理、polish release、edit release body.",
+  "upstream": {
+    "repo": "samanhappy/mcphub",
+    "path": ".agents/skills/polish-release",
+    "ref": "v1.3.8",
+    "commit": "68bddaa9272e2ab558efb965cee5d10b2694116a",
+    "entry_blob": "9b22bd414c638a7efa30da467ede9315069435ab"
+  }
+}
